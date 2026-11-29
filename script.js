@@ -3,16 +3,16 @@
 // ---------- Products data ----------
 const PRODUCTS = {
   newest: [
-    { img: 'assets/prod-1.jpg', cat: 'Men',    name: 'Casual T-shirt', price: 'Rp 126.500', old: 'Rp 149.000', badge: '10%' },
-    { img: 'assets/prod-2.jpg', cat: 'Ladies', name: 'Casual T-shirt', price: 'Rp 126.500', old: 'Rp 149.000', badge: '16%' },
-    { img: 'assets/prod-3.jpg', cat: 'Men',    name: 'Casual T-shirt', price: 'Rp 149.000', old: null,         badge: null },
-    { img: 'assets/prod-4.jpg', cat: 'Ladies', name: 'Casual T-shirt', price: 'Rp 149.000', old: null,         badge: null },
+    { img: 'assets/prod-1.jpg', cat: 'مردانه',    name: 'تیشرت روزمره', price: '۱۲۶٬۵۰۰ روپیه', old: '۱۴۹٬۰۰۰ روپیه', badge: '۱۰٪' },
+    { img: 'assets/prod-2.jpg', cat: 'زنانه', name: 'تیشرت روزمره', price: '۱۲۶٬۵۰۰ روپیه', old: '۱۴۹٬۰۰۰ روپیه', badge: '۱۶٪' },
+    { img: 'assets/prod-3.jpg', cat: 'مردانه',    name: 'تیشرت روزمره', price: '۱۴۹٬۰۰۰ روپیه', old: null,         badge: null },
+    { img: 'assets/prod-4.jpg', cat: 'زنانه', name: 'تیشرت روزمره', price: '۱۴۹٬۰۰۰ روپیه', old: null,         badge: null },
   ],
   featured: [
-    { img: 'assets/prod-3.jpg', cat: 'Men',    name: 'Casual T-shirt', price: 'Rp 99.000',  old: 'Rp 129.000', badge: '23%' },
-    { img: 'assets/prod-4.jpg', cat: 'Ladies', name: 'Casual T-shirt', price: 'Rp 119.000', old: 'Rp 149.000', badge: '20%' },
-    { img: 'assets/prod-1.jpg', cat: 'Men',    name: 'Casual T-shirt', price: 'Rp 89.000',  old: null,         badge: null },
-    { img: 'assets/prod-2.jpg', cat: 'Ladies', name: 'Casual T-shirt', price: 'Rp 139.000', old: 'Rp 169.000', badge: '18%' },
+    { img: 'assets/prod-3.jpg', cat: 'مردانه',    name: 'تیشرت روزمره', price: '۹۹٬۰۰۰ روپیه',  old: '۱۲۹٬۰۰۰ روپیه', badge: '۲۳٪' },
+    { img: 'assets/prod-4.jpg', cat: 'زنانه', name: 'تیشرت روزمره', price: '۱۱۹٬۰۰۰ روپیه', old: '۱۴۹٬۰۰۰ روپیه', badge: '۲۰٪' },
+    { img: 'assets/prod-1.jpg', cat: 'مردانه',    name: 'تیشرت روزمره', price: '۸۹٬۰۰۰ روپیه',  old: null,         badge: null },
+    { img: 'assets/prod-2.jpg', cat: 'زنانه', name: 'تیشرت روزمره', price: '۱۳۹٬۰۰۰ روپیه', old: '۱۶۹٬۰۰۰ روپیه', badge: '۱۸٪' },
   ],
 };
 
@@ -56,11 +56,6 @@ function setDot(i) {
 }
 dots.forEach((dot, i) => dot.addEventListener('click', () => setDot(i)));
 setInterval(() => setDot((dotIndex + 1) % dots.length), 4000);
-
-// ---------- Marquee ----------
-const track = document.getElementById('marqueeTrack');
-const chunk = Array.from({ length: 12 }, () => '<span>SAKAW <b>+</b></span>').join('');
-track.innerHTML = chunk + chunk; // duplicate for seamless loop
 
 // ---------- Mobile menu ----------
 document.getElementById('burger').addEventListener('click', () => {
