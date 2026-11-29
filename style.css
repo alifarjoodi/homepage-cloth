@@ -403,6 +403,25 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   padding: 30px 24px 26px;
   text-align: center;
 }
+.footer-contact {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+}
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
 .marketplaces {
   display: flex;
   justify-content: space-between;
