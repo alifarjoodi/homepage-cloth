@@ -21,7 +21,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
   background: var(--bg);
   color: var(--text);
   overflow-x: hidden;
@@ -184,17 +184,17 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   z-index: 1;
   font-size: clamp(48px, 6vw, 76px);
   font-weight: 800;
-  letter-spacing: 2px;
+  letter-spacing: 0;
   font-style: italic;
   line-height: 1;
   text-shadow: 0 14px 36px rgba(0, 0, 0, .45);
 }
 
-.hero-right { text-align: left; }
+.hero-right { text-align: right; }
 .hero-tag {
   display: block;
   font-size: 12px;
-  letter-spacing: 4px;
+  letter-spacing: 0;
   color: var(--muted);
   margin-bottom: 10px;
 }
@@ -219,19 +219,19 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 .banner-text {
   display: flex;
   align-items: center;
-  padding: 40px 16px 40px 56px;
+  padding: 40px 56px 40px 16px;
   flex: 0 0 auto;
 }
 .banner-text h2 {
   font-size: clamp(52px, 7.5vw, 96px);
   font-weight: 800;
-  line-height: .95;
+  line-height: 1.3;
   color: #141414;
-  letter-spacing: -1px;
+  letter-spacing: 0;
 }
 .banner-img {
   flex: 1;
-  clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, 90% 0, 100% 100%, 0 100%);
 }
 .banner-img img {
   width: 100%;
@@ -395,35 +395,6 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
   box-shadow: 0 24px 50px rgba(0, 0, 0, .4);
 }
 
-/* ---------- Marquee ---------- */
-.marquee {
-  margin-top: 90px;
-  background: #0c1024;
-  border-top: 1px solid #141a36;
-  border-bottom: 1px solid #141a36;
-  overflow: hidden;
-  padding: 18px 0;
-}
-.marquee-track {
-  display: flex;
-  gap: 40px;
-  width: max-content;
-  animation: scroll 22s linear infinite;
-}
-.marquee-track span {
-  font-size: 20px;
-  font-weight: 800;
-  font-style: italic;
-  color: #232a4a;
-  white-space: nowrap;
-  letter-spacing: 1px;
-}
-.marquee-track span b { color: #3d3578; font-weight: 800; }
-@keyframes scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-
 /* ---------- Footer ---------- */
 .footer-panel {
   margin-top: 70px;
@@ -447,7 +418,7 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 .footer-panel h4 {
   font-size: 22px;
   font-weight: 800;
-  letter-spacing: 2px;
+  letter-spacing: 0;
   margin-bottom: 10px;
 }
 .footer-mail { font-size: 13px; color: rgba(255, 255, 255, .75); margin-bottom: 18px; }
@@ -461,7 +432,7 @@ button { font-family: inherit; cursor: pointer; background: none; border: none; 
 @media (max-width: 1024px) {
   .hero-grid { grid-template-columns: 1fr 1fr; }
   .hero-center { order: -1; grid-column: 1 / -1; min-width: 0; min-height: 180px; }
-  .hero-right { text-align: left; }
+  .hero-right { text-align: right; }
   .cat-grid { grid-template-columns: repeat(3, 1fr); }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
   .feature { gap: 40px; }
