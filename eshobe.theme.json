@@ -1,0 +1,32 @@
+{
+  "contractVersion": 1,
+  "key": "homepage-cloth",
+  "name": "Homepage Cloth",
+  "nameFa": "فروشگاه پوشاک ساکاو",
+  "siteTypes": ["store"],
+  "locales": ["fa"],
+  "proxiesApi": true,
+  "capabilities": {
+    "commerce": true
+  },
+  "design": {
+    "primary": "#6c47ff",
+    "accent": "#f59e0b",
+    "background": "#ffffff",
+    "foreground": "#111111",
+    "radius": "md",
+    "lineHeight": 1.8
+  },
+  "build": {
+    "buildPack": "dockerfile",
+    "baseDirectory": "/",
+    "dockerfileLocation": "Dockerfile",
+    "installCommand": null,
+    "buildCommand": null,
+    "startCommand": "node server.mjs",
+    "publishDirectory": null,
+    "port": 3000,
+    "healthCheckPath": "/api/health",
+    "isStatic": false
+  }
+}
